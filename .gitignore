@@ -1,0 +1,34 @@
+# Secrets — never commit real credentials
+secrets.h
+**/secrets.h
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Arduino / build output
+*.bin
+*.elf
+build/
+
+# KiCad backups
+*-backups/
+*.kicad_pcb-bak
+fp-info-cache
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
+
+
+
+
