@@ -1,8 +1,6 @@
 # ESP32 Experiments
 
 Learning embedded systems hands-on with an ESP32, one small experiment at a time.
-I'm an Electrical Engineering and Information Technology student at TUM, interested
-in signal processing — these experiments are where theory meets a breadboard.
 
 ## Experiments
 
