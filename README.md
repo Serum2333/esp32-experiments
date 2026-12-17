@@ -19,6 +19,8 @@ Learning embedded systems hands-on with an ESP32, one small experiment at a time
 - [ ] 28BYJ-48 stepper motor
 - [ ] Keypad input
 - [ ] Buzzer tones
+- [ ] DHT22 temperature & humidity readout
+- [ ] OLED display (I2C)
 - [ ] ADC sampling + moving-average filter
 - [ ] FFT tone detection
 
@@ -27,6 +29,7 @@ Learning embedded systems hands-on with an ESP32, one small experiment at a time
 - Board: ESP32 dev board (USB-C)
 - Toolchain: Arduino IDE (`.ino` sketches)
 - Secrets (WiFi etc.) live in `secrets.h`, never committed — see `secrets.h.example`
+- Full parts list: [HARDWARE.md](HARDWARE.md)
 
 ## License
 
